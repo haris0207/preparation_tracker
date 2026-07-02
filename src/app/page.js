@@ -58,8 +58,8 @@ export default function Dashboard() {
         <div className="h-10 w-48 bg-surface-container rounded-lg" />
         <div className="h-28 bg-surface-container rounded-xl" />
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="h-32 bg-surface-container rounded-xl md:col-span-1" />
           <div className="h-32 bg-surface-container rounded-xl md:col-span-2" />
+          <div className="h-32 bg-surface-container rounded-xl md:col-span-1" />
         </div>
         <div className="space-y-4">
           <div className="h-6 w-32 bg-surface-container rounded" />
@@ -99,10 +99,10 @@ export default function Dashboard() {
 
       {/* Bento grid layout */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div className="lg:col-span-1">
+        <div className="lg:col-span-2">
           <TodayFocus key={refreshKey} />
         </div>
-        <div className="lg:col-span-2">
+        <div className="lg:col-span-1">
           <QuickStats key={refreshKey + 1} />
         </div>
       </div>

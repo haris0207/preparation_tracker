@@ -13,7 +13,7 @@ export default function QuickStats() {
 
   if (!stats) {
     return (
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 gap-4 h-full">
         {[...Array(4)].map((_, i) => (
           <div key={i} className="skeleton h-24" />
         ))}
@@ -29,7 +29,7 @@ export default function QuickStats() {
   ];
 
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+    <div className="grid grid-cols-2 gap-4 h-full">
       {items.map((item, i) => (
         <div key={i} className="card-bg rounded-xl p-6 flex flex-col justify-center items-center text-center">
           <span className="font-label-caps text-label-caps text-on-surface-variant text-[11px] mb-2 uppercase tracking-wider">

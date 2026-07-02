@@ -6,18 +6,60 @@
     "totalHours": 40,
     "difficulty": "easy",
     "phase": 1,
-    "activeMonths": ["July"],
+    "activeMonths": [
+      "July"
+    ],
     "chapters": [
-      { "id": "c-1", "name": "Variables & Data Types", "allocatedHours": 4 },
-      { "id": "c-2", "name": "Operators & Expressions", "allocatedHours": 4 },
-      { "id": "c-3", "name": "Control Flow", "allocatedHours": 4 },
-      { "id": "c-4", "name": "Functions & Recursion", "allocatedHours": 5 },
-      { "id": "c-5", "name": "Arrays", "allocatedHours": 4 },
-      { "id": "c-6", "name": "Strings", "allocatedHours": 3 },
-      { "id": "c-7", "name": "Pointers", "allocatedHours": 6 },
-      { "id": "c-8", "name": "Structures & Unions", "allocatedHours": 4 },
-      { "id": "c-9", "name": "Dynamic Memory Allocation", "allocatedHours": 3 },
-      { "id": "c-10", "name": "File Handling", "allocatedHours": 3 }
+      {
+        "id": "c-1",
+        "name": "Variables & Data Types",
+        "allocatedHours": 4
+      },
+      {
+        "id": "c-2",
+        "name": "Operators & Expressions",
+        "allocatedHours": 4
+      },
+      {
+        "id": "c-3",
+        "name": "Control Flow",
+        "allocatedHours": 4
+      },
+      {
+        "id": "c-4",
+        "name": "Functions & Recursion",
+        "allocatedHours": 5
+      },
+      {
+        "id": "c-5",
+        "name": "Arrays",
+        "allocatedHours": 4
+      },
+      {
+        "id": "c-6",
+        "name": "Strings",
+        "allocatedHours": 3
+      },
+      {
+        "id": "c-7",
+        "name": "Pointers",
+        "allocatedHours": 6
+      },
+      {
+        "id": "c-8",
+        "name": "Structures & Unions",
+        "allocatedHours": 4
+      },
+      {
+        "id": "c-9",
+        "name": "Dynamic Memory Allocation",
+        "allocatedHours": 3
+      },
+      {
+        "id": "c-10",
+        "name": "File Handling",
+        "allocatedHours": 3
+      }
     ]
   },
   {
@@ -27,20 +69,71 @@
     "totalHours": 90,
     "difficulty": "heavy",
     "phase": 1,
-    "activeMonths": ["July", "August"],
+    "activeMonths": [
+      "July",
+      "August"
+    ],
     "chapters": [
-      { "id": "dm-1", "name": "Propositional Logic", "allocatedHours": 8 },
-      { "id": "dm-2", "name": "First Order Logic", "allocatedHours": 8 },
-      { "id": "dm-3", "name": "Sets & Relations", "allocatedHours": 8 },
-      { "id": "dm-4", "name": "Functions", "allocatedHours": 6 },
-      { "id": "dm-5", "name": "Partial Orders & Lattices", "allocatedHours": 8 },
-      { "id": "dm-6", "name": "Monoids & Groups", "allocatedHours": 8 },
-      { "id": "dm-7", "name": "Graph Connectivity", "allocatedHours": 8 },
-      { "id": "dm-8", "name": "Graph Matching", "allocatedHours": 6 },
-      { "id": "dm-9", "name": "Graph Colouring", "allocatedHours": 6 },
-      { "id": "dm-10", "name": "Combinatorics & Counting", "allocatedHours": 10 },
-      { "id": "dm-11", "name": "Recurrence Relations", "allocatedHours": 8 },
-      { "id": "dm-12", "name": "Generating Functions", "allocatedHours": 6 }
+      {
+        "id": "dm-1",
+        "name": "Propositional Logic",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dm-2",
+        "name": "First Order Logic",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dm-3",
+        "name": "Sets & Relations",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dm-4",
+        "name": "Functions",
+        "allocatedHours": 6
+      },
+      {
+        "id": "dm-5",
+        "name": "Partial Orders & Lattices",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dm-6",
+        "name": "Monoids & Groups",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dm-7",
+        "name": "Graph Connectivity",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dm-8",
+        "name": "Graph Matching",
+        "allocatedHours": 6
+      },
+      {
+        "id": "dm-9",
+        "name": "Graph Colouring",
+        "allocatedHours": 6
+      },
+      {
+        "id": "dm-10",
+        "name": "Combinatorics & Counting",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dm-11",
+        "name": "Recurrence Relations",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dm-12",
+        "name": "Generating Functions",
+        "allocatedHours": 6
+      }
     ]
   },
   {
@@ -50,19 +143,66 @@
     "totalHours": 90,
     "difficulty": "heavy",
     "phase": 1,
-    "activeMonths": ["July", "August"],
+    "activeMonths": [
+      "July",
+      "August"
+    ],
     "chapters": [
-      { "id": "em-1", "name": "Matrices & Determinants", "allocatedHours": 8 },
-      { "id": "em-2", "name": "System of Linear Equations", "allocatedHours": 8 },
-      { "id": "em-3", "name": "Eigenvalues & Eigenvectors", "allocatedHours": 10 },
-      { "id": "em-4", "name": "LU Decomposition", "allocatedHours": 6 },
-      { "id": "em-5", "name": "Limits & Continuity", "allocatedHours": 8 },
-      { "id": "em-6", "name": "Differentiability & Maxima/Minima", "allocatedHours": 8 },
-      { "id": "em-7", "name": "Mean Value Theorem", "allocatedHours": 6 },
-      { "id": "em-8", "name": "Integration", "allocatedHours": 8 },
-      { "id": "em-9", "name": "Random Variables & Distributions", "allocatedHours": 10 },
-      { "id": "em-10", "name": "Mean/Median/Mode/Std Dev", "allocatedHours": 8 },
-      { "id": "em-11", "name": "Conditional Probability & Bayes Theorem", "allocatedHours": 10 }
+      {
+        "id": "em-1",
+        "name": "Matrices & Determinants",
+        "allocatedHours": 8
+      },
+      {
+        "id": "em-2",
+        "name": "System of Linear Equations",
+        "allocatedHours": 8
+      },
+      {
+        "id": "em-3",
+        "name": "Eigenvalues & Eigenvectors",
+        "allocatedHours": 10
+      },
+      {
+        "id": "em-4",
+        "name": "LU Decomposition",
+        "allocatedHours": 6
+      },
+      {
+        "id": "em-5",
+        "name": "Limits & Continuity",
+        "allocatedHours": 8
+      },
+      {
+        "id": "em-6",
+        "name": "Differentiability & Maxima/Minima",
+        "allocatedHours": 8
+      },
+      {
+        "id": "em-7",
+        "name": "Mean Value Theorem",
+        "allocatedHours": 6
+      },
+      {
+        "id": "em-8",
+        "name": "Integration",
+        "allocatedHours": 8
+      },
+      {
+        "id": "em-9",
+        "name": "Random Variables & Distributions",
+        "allocatedHours": 10
+      },
+      {
+        "id": "em-10",
+        "name": "Mean/Median/Mode/Std Dev",
+        "allocatedHours": 8
+      },
+      {
+        "id": "em-11",
+        "name": "Conditional Probability & Bayes Theorem",
+        "allocatedHours": 10
+      }
     ]
   },
   {
@@ -72,15 +212,42 @@
     "totalHours": 80,
     "difficulty": "easy",
     "phase": 1,
-    "activeMonths": ["July"],
+    "activeMonths": [
+      "July"
+    ],
     "chapters": [
-      { "id": "dl-1", "name": "Boolean Algebra", "allocatedHours": 14 },
-      { "id": "dl-2", "name": "Combinational Circuits", "allocatedHours": 16 },
-      { "id": "dl-3", "name": "Sequential Circuits", "allocatedHours": 16 },
-      { "id": "dl-4", "name": "Minimization", "allocatedHours": 12 },
-      { "id": "dl-5", "name": "Number Representations", "allocatedHours": 10 },
-      { "id": "dl-6", "name": "Computer Arithmetic (Fixed & Floating Point)", "allocatedHours": 12 }
-    ]
+      {
+        "id": "dl-1",
+        "name": "Boolean Algebra",
+        "allocatedHours": 14
+      },
+      {
+        "id": "dl-2",
+        "name": "Combinational Circuits",
+        "allocatedHours": 16
+      },
+      {
+        "id": "dl-3",
+        "name": "Sequential Circuits",
+        "allocatedHours": 16
+      },
+      {
+        "id": "dl-4",
+        "name": "Minimization",
+        "allocatedHours": 12
+      },
+      {
+        "id": "dl-5",
+        "name": "Number Representations",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dl-6",
+        "name": "Computer Arithmetic (Fixed & Floating Point)",
+        "allocatedHours": 12
+      }
+    ],
+    "isPinned": true
   },
   {
     "id": "dsa-algorithms",
@@ -89,23 +256,86 @@
     "totalHours": 163,
     "difficulty": "medium",
     "phase": 2,
-    "activeMonths": ["August", "September"],
+    "activeMonths": [
+      "August",
+      "September"
+    ],
     "chapters": [
-      { "id": "dsa-1", "name": "Arrays & Strings", "allocatedHours": 10 },
-      { "id": "dsa-2", "name": "Stacks & Queues", "allocatedHours": 10 },
-      { "id": "dsa-3", "name": "Linked Lists", "allocatedHours": 10 },
-      { "id": "dsa-4", "name": "Trees & Binary Search Trees", "allocatedHours": 14 },
-      { "id": "dsa-5", "name": "Binary Heaps", "allocatedHours": 8 },
-      { "id": "dsa-6", "name": "Graphs", "allocatedHours": 14 },
-      { "id": "dsa-7", "name": "Searching & Sorting", "allocatedHours": 12 },
-      { "id": "dsa-8", "name": "Hashing", "allocatedHours": 8 },
-      { "id": "dsa-9", "name": "Asymptotic Complexity", "allocatedHours": 9 },
-      { "id": "dsa-10", "name": "Greedy Algorithms", "allocatedHours": 12 },
-      { "id": "dsa-11", "name": "Dynamic Programming", "allocatedHours": 18 },
-      { "id": "dsa-12", "name": "Divide & Conquer", "allocatedHours": 10 },
-      { "id": "dsa-13", "name": "Graph Traversals", "allocatedHours": 10 },
-      { "id": "dsa-14", "name": "Minimum Spanning Trees", "allocatedHours": 10 },
-      { "id": "dsa-15", "name": "Shortest Paths", "allocatedHours": 8 }
+      {
+        "id": "dsa-1",
+        "name": "Arrays & Strings",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dsa-2",
+        "name": "Stacks & Queues",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dsa-3",
+        "name": "Linked Lists",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dsa-4",
+        "name": "Trees & Binary Search Trees",
+        "allocatedHours": 14
+      },
+      {
+        "id": "dsa-5",
+        "name": "Binary Heaps",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dsa-6",
+        "name": "Graphs",
+        "allocatedHours": 14
+      },
+      {
+        "id": "dsa-7",
+        "name": "Searching & Sorting",
+        "allocatedHours": 12
+      },
+      {
+        "id": "dsa-8",
+        "name": "Hashing",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dsa-9",
+        "name": "Asymptotic Complexity",
+        "allocatedHours": 9
+      },
+      {
+        "id": "dsa-10",
+        "name": "Greedy Algorithms",
+        "allocatedHours": 12
+      },
+      {
+        "id": "dsa-11",
+        "name": "Dynamic Programming",
+        "allocatedHours": 18
+      },
+      {
+        "id": "dsa-12",
+        "name": "Divide & Conquer",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dsa-13",
+        "name": "Graph Traversals",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dsa-14",
+        "name": "Minimum Spanning Trees",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dsa-15",
+        "name": "Shortest Paths",
+        "allocatedHours": 8
+      }
     ]
   },
   {
@@ -115,17 +345,55 @@
     "totalHours": 103,
     "difficulty": "medium",
     "phase": 2,
-    "activeMonths": ["August"],
+    "activeMonths": [
+      "August"
+    ],
     "chapters": [
-      { "id": "coa-1", "name": "Machine Instructions & Addressing Modes", "allocatedHours": 12 },
-      { "id": "coa-2", "name": "ALU Design", "allocatedHours": 10 },
-      { "id": "coa-3", "name": "Data-path & Control Unit", "allocatedHours": 12 },
-      { "id": "coa-4", "name": "Instruction Pipelining", "allocatedHours": 14 },
-      { "id": "coa-5", "name": "Pipeline Hazards", "allocatedHours": 12 },
-      { "id": "coa-6", "name": "Cache Memory", "allocatedHours": 15 },
-      { "id": "coa-7", "name": "Main Memory", "allocatedHours": 10 },
-      { "id": "coa-8", "name": "Secondary Storage", "allocatedHours": 8 },
-      { "id": "coa-9", "name": "I/O Interface (Interrupt & DMA)", "allocatedHours": 10 }
+      {
+        "id": "coa-1",
+        "name": "Machine Instructions & Addressing Modes",
+        "allocatedHours": 12
+      },
+      {
+        "id": "coa-2",
+        "name": "ALU Design",
+        "allocatedHours": 10
+      },
+      {
+        "id": "coa-3",
+        "name": "Data-path & Control Unit",
+        "allocatedHours": 12
+      },
+      {
+        "id": "coa-4",
+        "name": "Instruction Pipelining",
+        "allocatedHours": 14
+      },
+      {
+        "id": "coa-5",
+        "name": "Pipeline Hazards",
+        "allocatedHours": 12
+      },
+      {
+        "id": "coa-6",
+        "name": "Cache Memory",
+        "allocatedHours": 15
+      },
+      {
+        "id": "coa-7",
+        "name": "Main Memory",
+        "allocatedHours": 10
+      },
+      {
+        "id": "coa-8",
+        "name": "Secondary Storage",
+        "allocatedHours": 8
+      },
+      {
+        "id": "coa-9",
+        "name": "I/O Interface (Interrupt & DMA)",
+        "allocatedHours": 10
+      }
     ]
   },
   {
@@ -135,16 +403,50 @@
     "totalHours": 267,
     "difficulty": "heavy",
     "phase": 3,
-    "activeMonths": ["September"],
+    "activeMonths": [
+      "September"
+    ],
     "chapters": [
-      { "id": "toc-1", "name": "Regular Expressions", "allocatedHours": 30 },
-      { "id": "toc-2", "name": "Finite Automata (DFA/NFA)", "allocatedHours": 40 },
-      { "id": "toc-3", "name": "Context-Free Grammars", "allocatedHours": 35 },
-      { "id": "toc-4", "name": "Push-Down Automata", "allocatedHours": 35 },
-      { "id": "toc-5", "name": "Regular & Context-Free Languages", "allocatedHours": 30 },
-      { "id": "toc-6", "name": "Pumping Lemma", "allocatedHours": 30 },
-      { "id": "toc-7", "name": "Turing Machines", "allocatedHours": 40 },
-      { "id": "toc-8", "name": "Undecidability", "allocatedHours": 27 }
+      {
+        "id": "toc-1",
+        "name": "Regular Expressions",
+        "allocatedHours": 30
+      },
+      {
+        "id": "toc-2",
+        "name": "Finite Automata (DFA/NFA)",
+        "allocatedHours": 40
+      },
+      {
+        "id": "toc-3",
+        "name": "Context-Free Grammars",
+        "allocatedHours": 35
+      },
+      {
+        "id": "toc-4",
+        "name": "Push-Down Automata",
+        "allocatedHours": 35
+      },
+      {
+        "id": "toc-5",
+        "name": "Regular & Context-Free Languages",
+        "allocatedHours": 30
+      },
+      {
+        "id": "toc-6",
+        "name": "Pumping Lemma",
+        "allocatedHours": 30
+      },
+      {
+        "id": "toc-7",
+        "name": "Turing Machines",
+        "allocatedHours": 40
+      },
+      {
+        "id": "toc-8",
+        "name": "Undecidability",
+        "allocatedHours": 27
+      }
     ]
   },
   {
@@ -154,18 +456,60 @@
     "totalHours": 90,
     "difficulty": "medium",
     "phase": 4,
-    "activeMonths": ["October"],
+    "activeMonths": [
+      "October"
+    ],
     "chapters": [
-      { "id": "os-1", "name": "System Calls", "allocatedHours": 6 },
-      { "id": "os-2", "name": "Processes & Threads", "allocatedHours": 10 },
-      { "id": "os-3", "name": "Inter-Process Communication", "allocatedHours": 8 },
-      { "id": "os-4", "name": "Concurrency & Synchronization", "allocatedHours": 14 },
-      { "id": "os-5", "name": "Deadlock", "allocatedHours": 10 },
-      { "id": "os-6", "name": "CPU Scheduling", "allocatedHours": 12 },
-      { "id": "os-7", "name": "I/O Scheduling", "allocatedHours": 6 },
-      { "id": "os-8", "name": "Memory Management", "allocatedHours": 10 },
-      { "id": "os-9", "name": "Virtual Memory", "allocatedHours": 8 },
-      { "id": "os-10", "name": "File Systems", "allocatedHours": 6 }
+      {
+        "id": "os-1",
+        "name": "System Calls",
+        "allocatedHours": 6
+      },
+      {
+        "id": "os-2",
+        "name": "Processes & Threads",
+        "allocatedHours": 10
+      },
+      {
+        "id": "os-3",
+        "name": "Inter-Process Communication",
+        "allocatedHours": 8
+      },
+      {
+        "id": "os-4",
+        "name": "Concurrency & Synchronization",
+        "allocatedHours": 14
+      },
+      {
+        "id": "os-5",
+        "name": "Deadlock",
+        "allocatedHours": 10
+      },
+      {
+        "id": "os-6",
+        "name": "CPU Scheduling",
+        "allocatedHours": 12
+      },
+      {
+        "id": "os-7",
+        "name": "I/O Scheduling",
+        "allocatedHours": 6
+      },
+      {
+        "id": "os-8",
+        "name": "Memory Management",
+        "allocatedHours": 10
+      },
+      {
+        "id": "os-9",
+        "name": "Virtual Memory",
+        "allocatedHours": 8
+      },
+      {
+        "id": "os-10",
+        "name": "File Systems",
+        "allocatedHours": 6
+      }
     ]
   },
   {
@@ -175,18 +519,60 @@
     "totalHours": 90,
     "difficulty": "medium",
     "phase": 4,
-    "activeMonths": ["October"],
+    "activeMonths": [
+      "October"
+    ],
     "chapters": [
-      { "id": "dbms-1", "name": "ER Model", "allocatedHours": 8 },
-      { "id": "dbms-2", "name": "Relational Model & Relational Algebra", "allocatedHours": 12 },
-      { "id": "dbms-3", "name": "Tuple Calculus", "allocatedHours": 8 },
-      { "id": "dbms-4", "name": "SQL", "allocatedHours": 8 },
-      { "id": "dbms-5", "name": "Integrity Constraints", "allocatedHours": 6 },
-      { "id": "dbms-6", "name": "Normal Forms", "allocatedHours": 14 },
-      { "id": "dbms-7", "name": "File Organization", "allocatedHours": 8 },
-      { "id": "dbms-8", "name": "Indexing (B & B+ Trees)", "allocatedHours": 10 },
-      { "id": "dbms-9", "name": "Transactions", "allocatedHours": 8 },
-      { "id": "dbms-10", "name": "Concurrency Control", "allocatedHours": 8 }
+      {
+        "id": "dbms-1",
+        "name": "ER Model",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dbms-2",
+        "name": "Relational Model & Relational Algebra",
+        "allocatedHours": 12
+      },
+      {
+        "id": "dbms-3",
+        "name": "Tuple Calculus",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dbms-4",
+        "name": "SQL",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dbms-5",
+        "name": "Integrity Constraints",
+        "allocatedHours": 6
+      },
+      {
+        "id": "dbms-6",
+        "name": "Normal Forms",
+        "allocatedHours": 14
+      },
+      {
+        "id": "dbms-7",
+        "name": "File Organization",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dbms-8",
+        "name": "Indexing (B & B+ Trees)",
+        "allocatedHours": 10
+      },
+      {
+        "id": "dbms-9",
+        "name": "Transactions",
+        "allocatedHours": 8
+      },
+      {
+        "id": "dbms-10",
+        "name": "Concurrency Control",
+        "allocatedHours": 8
+      }
     ]
   },
   {
@@ -196,18 +582,60 @@
     "totalHours": 250,
     "difficulty": "heavy",
     "phase": 5,
-    "activeMonths": ["November"],
+    "activeMonths": [
+      "November"
+    ],
     "chapters": [
-      { "id": "cn-1", "name": "OSI & TCP/IP Models", "allocatedHours": 20 },
-      { "id": "cn-2", "name": "Packet/Circuit/Virtual Circuit Switching", "allocatedHours": 20 },
-      { "id": "cn-3", "name": "Data Link Layer (Framing & Error Detection)", "allocatedHours": 28 },
-      { "id": "cn-4", "name": "Medium Access Control & Ethernet Bridging", "allocatedHours": 25 },
-      { "id": "cn-5", "name": "Routing Protocols", "allocatedHours": 30 },
-      { "id": "cn-6", "name": "IP Addressing & CIDR", "allocatedHours": 30 },
-      { "id": "cn-7", "name": "IP Support Protocols (ARP/DHCP/ICMP/NAT)", "allocatedHours": 22 },
-      { "id": "cn-8", "name": "Transport Layer (Flow & Congestion Control)", "allocatedHours": 30 },
-      { "id": "cn-9", "name": "UDP & TCP & Sockets", "allocatedHours": 25 },
-      { "id": "cn-10", "name": "Application Layer (DNS/SMTP/HTTP/FTP/Email)", "allocatedHours": 20 }
+      {
+        "id": "cn-1",
+        "name": "OSI & TCP/IP Models",
+        "allocatedHours": 20
+      },
+      {
+        "id": "cn-2",
+        "name": "Packet/Circuit/Virtual Circuit Switching",
+        "allocatedHours": 20
+      },
+      {
+        "id": "cn-3",
+        "name": "Data Link Layer (Framing & Error Detection)",
+        "allocatedHours": 28
+      },
+      {
+        "id": "cn-4",
+        "name": "Medium Access Control & Ethernet Bridging",
+        "allocatedHours": 25
+      },
+      {
+        "id": "cn-5",
+        "name": "Routing Protocols",
+        "allocatedHours": 30
+      },
+      {
+        "id": "cn-6",
+        "name": "IP Addressing & CIDR",
+        "allocatedHours": 30
+      },
+      {
+        "id": "cn-7",
+        "name": "IP Support Protocols (ARP/DHCP/ICMP/NAT)",
+        "allocatedHours": 22
+      },
+      {
+        "id": "cn-8",
+        "name": "Transport Layer (Flow & Congestion Control)",
+        "allocatedHours": 30
+      },
+      {
+        "id": "cn-9",
+        "name": "UDP & TCP & Sockets",
+        "allocatedHours": 25
+      },
+      {
+        "id": "cn-10",
+        "name": "Application Layer (DNS/SMTP/HTTP/FTP/Email)",
+        "allocatedHours": 20
+      }
     ]
   },
   {
@@ -217,11 +645,25 @@
     "totalHours": 30,
     "difficulty": "medium",
     "phase": 5,
-    "activeMonths": ["November"],
+    "activeMonths": [
+      "November"
+    ],
     "chapters": [
-      { "id": "cd-1", "name": "Lexical Analysis", "allocatedHours": 10 },
-      { "id": "cd-2", "name": "Parsing", "allocatedHours": 12 },
-      { "id": "cd-3", "name": "PYQ Practice & High-Yield Topics", "allocatedHours": 8 }
+      {
+        "id": "cd-1",
+        "name": "Lexical Analysis",
+        "allocatedHours": 10
+      },
+      {
+        "id": "cd-2",
+        "name": "Parsing",
+        "allocatedHours": 12
+      },
+      {
+        "id": "cd-3",
+        "name": "PYQ Practice & High-Yield Topics",
+        "allocatedHours": 8
+      }
     ]
   },
   {
@@ -231,13 +673,36 @@
     "totalHours": 90,
     "difficulty": "easy",
     "phase": 6,
-    "activeMonths": ["December", "January"],
+    "activeMonths": [
+      "December",
+      "January"
+    ],
     "chapters": [
-      { "id": "apt-1", "name": "Verbal Ability & Grammar", "allocatedHours": 20 },
-      { "id": "apt-2", "name": "Quantitative Aptitude", "allocatedHours": 25 },
-      { "id": "apt-3", "name": "Logical & Analytical Reasoning", "allocatedHours": 20 },
-      { "id": "apt-4", "name": "Data Interpretation", "allocatedHours": 15 },
-      { "id": "apt-5", "name": "PYQ Practice", "allocatedHours": 10 }
+      {
+        "id": "apt-1",
+        "name": "Verbal Ability & Grammar",
+        "allocatedHours": 20
+      },
+      {
+        "id": "apt-2",
+        "name": "Quantitative Aptitude",
+        "allocatedHours": 25
+      },
+      {
+        "id": "apt-3",
+        "name": "Logical & Analytical Reasoning",
+        "allocatedHours": 20
+      },
+      {
+        "id": "apt-4",
+        "name": "Data Interpretation",
+        "allocatedHours": 15
+      },
+      {
+        "id": "apt-5",
+        "name": "PYQ Practice",
+        "allocatedHours": 10
+      }
     ]
   }
 ]
