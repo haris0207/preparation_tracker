@@ -31,9 +31,32 @@ export default function SubjectsPage() {
     return () => window.removeEventListener('open-log-modal', handleOpenModal);
   }, []);
 
+  // Listen for pin-toggle refresh event
+  useEffect(() => {
+    const handleRefresh = () => setRefreshKey(k => k + 1);
+    window.addEventListener('refresh-data', handleRefresh);
+    return () => window.removeEventListener('refresh-data', handleRefresh);
+  }, []);
+
   const handleLogSave = () => {
     setToast({ message: 'Session logged successfully', type: 'success', visible: true });
     setRefreshKey(k => k + 1);
+  };
+
+  const handlePinToggle = async (e, s) => {
+    e.stopPropagation();
+    try {
+      const res = await fetch('/api/subjects', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ slug: s.slug, updates: { isPinned: !s.isPinned } }),
+      });
+      if (res.ok) {
+        window.dispatchEvent(new CustomEvent('refresh-data'));
+      }
+    } catch (err) {
+      console.error(err);
+    }
   };
 
   const filtered = subjects
@@ -162,7 +185,7 @@ export default function SubjectsPage() {
               {/* Subject Details */}
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2 mb-1">
-                  <h3 className="text-[14px] font-medium text-primary truncate">{s.name}</h3>
+                  <h3 className="text-[14px] font-medium text-primary truncate pr-8">{s.name}</h3>
                   <div className={`w-1.5 h-1.5 rounded-full ${dotColor}`} />
                 </div>
                 <div className="flex items-center gap-3 text-xs text-on-surface-variant font-mono">
@@ -174,7 +197,20 @@ export default function SubjectsPage() {
                 </div>
               </div>
 
-              {/* Linear progress and stats */}
+              {/* Pin Focus Toggle Button inside list item */}
+              <button
+                onClick={(e) => handlePinToggle(e, s)}
+                className={`p-1.5 rounded hover:bg-white/5 cursor-pointer mr-2 transition-colors ${
+                  s.isPinned ? 'text-accent' : 'text-on-surface-variant opacity-0 group-hover:opacity-100'
+                }`}
+                title={s.isPinned ? 'Unpin from Today\'s Focus' : 'Pin to Today\'s Focus'}
+              >
+                <span className={`material-symbols-outlined text-[16px] ${s.isPinned ? 'filled-icon' : ''}`}>
+                  push_pin
+                </span>
+              </button>
+
+              {/* Stats & Linear Progress */}
               <div className="flex items-center gap-6 mt-4 sm:mt-0 ml-14 sm:ml-0">
                 <div className="text-right font-mono">
                   <p className="text-sm font-medium text-primary">{completed} / {total}h</p>

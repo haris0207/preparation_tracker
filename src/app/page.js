@@ -40,6 +40,13 @@ export default function Dashboard() {
     return () => window.removeEventListener('open-log-modal', handleOpenModal);
   }, []);
 
+  // Listen for pin-toggle refresh event
+  useEffect(() => {
+    const handleRefresh = () => setRefreshKey(k => k + 1);
+    window.addEventListener('refresh-data', handleRefresh);
+    return () => window.removeEventListener('refresh-data', handleRefresh);
+  }, []);
+
   const handleLogSave = () => {
     setToast({ message: 'Session logged successfully', type: 'success', visible: true });
     setRefreshKey(k => k + 1);

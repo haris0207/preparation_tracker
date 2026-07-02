@@ -108,5 +108,10 @@ export function getActivePhase(currentDate = new Date()) {
 export function getRecommendedSubjects(subjects, currentDate = new Date()) {
   const date = new Date(currentDate);
   const monthName = MONTH_NAMES[date.getMonth()];
-  return subjects.filter(s => s.activeMonths && s.activeMonths.includes(monthName));
+  
+  // Prioritize pinned subjects
+  const pinned = subjects.filter(s => s.isPinned);
+  const recommended = subjects.filter(s => s.activeMonths && s.activeMonths.includes(monthName) && !s.isPinned);
+  
+  return [...pinned, ...recommended];
 }
