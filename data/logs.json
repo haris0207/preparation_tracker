@@ -1,0 +1,17 @@
+[
+  {
+    "id": "161a451d-6840-4bce-85ea-5503fc33b5ee",
+    "subjectSlug": "discrete-mathematics",
+    "hoursLogged": 2,
+    "chapterIds": [
+      "dm-1"
+    ],
+    "topicsCovered": [
+      "Propositional Logic"
+    ],
+    "weakAreas": [],
+    "notes": "",
+    "date": "2026-07-01",
+    "createdAt": "2026-07-02T18:50:02.189Z"
+  }
+]
